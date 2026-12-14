@@ -10,10 +10,10 @@ I’m **Jiawei Liu** (Tommaso), a product designer and creative technologist bas
 | --- | --- | --- |
 | [**Period**<br>句点](https://www.liujiawei.cc/projects/period.html) | Type a missing word in Chinese and keep writing in English. A local model translates it when you pause. | Windows, local AI |
 | [**Portfolio**](https://www.liujiawei.cc/) | A WebGL gallery where each piece hangs by two threads in the fog. | WebGL2, JavaScript |
-| [**Whisperfield**](https://www.liujiawei.cc/projects/whisperfield.html) | In this group proposal, only the grass near a footstep lights up. I designed and modelled the room and recorded the landscapes. | Spatial design, 3D modelling |
+| [**Whisperfield**](https://www.liujiawei.cc/projects/whisperfield.html) | An immersive meditation space designed for neurodivergent people. | Spatial design, 3D modelling |
 | [**Petition**<br>递表](https://www.liujiawei.cc/projects/petition.html) | A card game in development. Each card draws on a documented folk belief or Daoist text. | Unity HDRP, Blender |
 | [**TRACE**](https://www.liujiawei.cc/projects/trace.html) | A detective game in development. A drop of blood reveals a person’s distance and direction. | Godot |
-| [**CoLab**](https://www.liujiawei.cc/projects/colab.html) | I proposed letting students ask questions beside live slides and redesigned the interface after our team’s exhibition. | Figma, JavaScript |
+| [**CoLab**](https://www.liujiawei.cc/projects/colab.html) | A platform designed to help students at traditional universities learn more efficiently. | Figma, JavaScript |
 
 ## How I work
 
