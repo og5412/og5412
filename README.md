@@ -8,12 +8,12 @@ I’m **Jiawei Liu** (Tommaso), a product designer and creative technologist bas
 
 | Project | What I’m exploring | Built with |
 | --- | --- | --- |
-| [**Period**<br>句点](https://www.liujiawei.cc/projects/period.html) | Type a missing word in Chinese and keep writing in English. A local model translates it when you pause. | Windows, local AI |
-| [**Portfolio**](https://www.liujiawei.cc/) | A WebGL gallery where each piece hangs by two threads in the fog. | WebGL2, JavaScript |
-| [**Whisperfield**](https://www.liujiawei.cc/projects/whisperfield.html) | An immersive meditation space designed for neurodivergent people. | Spatial design, 3D modelling |
-| [**Petition**<br>递表](https://www.liujiawei.cc/projects/petition.html) | A card game in development. Each card draws on a documented folk belief or Daoist text. | Unity HDRP, Blender |
+| [**Period**<br>句点](https://www.liujiawei.cc/projects/period.html) | A multilingual Windows input method. Type “Let’s meet at the stazione.” Pause after the full stop and Period replaces “stazione” with “station” in place. | Windows, local AI |
+| [**Portfolio**](https://www.liujiawei.cc/) | As you scroll, four dots fall from my name and bounce off project cards and a timeline in real-time WebGL fog. | WebGL2, JavaScript |
+| [**Whisperfield**](https://www.liujiawei.cc/projects/whisperfield.html) | A group proposal for a meditation room where each footstep lights a few blades of grass without changing the view on the four shared screens. | Spatial design, 3D modelling |
+| [**Petition**<br>递表](https://www.liujiawei.cc/projects/petition.html) | A card game in development with three playable cases on Windows. Each card cites a folk belief or a Daoist text. | Unity HDRP, Blender |
 | [**TRACE**](https://www.liujiawei.cc/projects/trace.html) | A detective game in development. A drop of blood reveals a person’s distance and direction. | Godot |
-| [**CoLab**](https://www.liujiawei.cc/projects/colab.html) | A platform designed to help students at traditional universities learn more efficiently. | Figma, JavaScript |
+| [**CoLab**](https://www.liujiawei.cc/projects/colab.html) | Ask a question about a slide as a student, then open the tutor demo in the same browser to answer it. | Figma, JavaScript |
 
 ## How I work
 
