@@ -8,6 +8,7 @@ I’m **Jiawei Liu** (Tommaso), a product designer and creative technologist bas
 
 | Project | What I’m exploring | Built with |
 | --- | --- | --- |
+| [**Creative Memory**](https://github.com/og5412/ai-that-creates-what-you-love) | A design skill that remembers what you liked about a reference and which choices should carry over to your next project. | Codex, Claude Code |
 | [**Period**<br>句点](https://www.liujiawei.cc/projects/period.html) | A multilingual Windows input method. Type “Let’s meet at the stazione.” Pause after the full stop and Period replaces “stazione” with “station” in place. | Windows, local AI |
 | [**Portfolio**](https://www.liujiawei.cc/) | As you scroll, four dots fall from my name and bounce off project cards and a timeline in real-time WebGL fog. | WebGL2, JavaScript |
 | [**Whisperfield**](https://www.liujiawei.cc/projects/whisperfield.html) | A group proposal for a meditation room where each footstep lights a few blades of grass without changing the view on the four shared screens. | Spatial design, 3D modelling |
@@ -21,4 +22,4 @@ I start with a hunch and test it through observation, interviews and working pro
 
 ---
 
-<sub>© 2026 Jiawei Liu (Tommaso Liu). All rights reserved. Project repositories are private. Please [get in touch](mailto:Tommaso.Liu@outlook.com) about reuse or collaboration.</sub>
+<sub>© 2026 Jiawei Liu (Tommaso Liu). All rights reserved. Creative Memory is public. The other project repositories are private. Please [get in touch](mailto:Tommaso.Liu@outlook.com) about reuse or collaboration.</sub>
